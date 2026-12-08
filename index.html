@@ -175,6 +175,16 @@
     border-radius: 16px; overflow: hidden; background: #000;
   }
   .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .video-modo { border-left: 8px solid var(--int); }
+  .video-modo.ava { border-left-color: var(--ava); }
+  .video-modo.fiesta { border-left-color: var(--fiesta); }
+  .video-modo h3 { display: inline-block; margin: 0 8px 12px 0; }
+  .video-modo .video { margin-top: 4px; }
+  .video.proximamente {
+    display: flex; align-items: center; justify-content: center;
+    background: var(--etiqueta); color: var(--suave);
+    font-weight: 800; font-size: 18px;
+  }
 
   .redes { display: flex; gap: 12px; flex-wrap: wrap; }
   .red {
@@ -244,14 +254,31 @@
       <a class="enlace-ver" target="_blank" rel="noopener" href="Reglas.pdf">o léelas online sin descargar →</a>
     </div>
 
-    <h2>Aprende a jugar en 5 minutos</h2>
-    <div class="caja azul">
+    <h2>Aprende a jugar</h2>
+
+    <!-- Para añadir un vídeo: copia el ID de YouTube (lo que va detrás de "watch?v=") en el src del iframe y en el enlace -->
+    <div class="caja video-modo">
+      <h3>Mollete</h3><span class="insignia">Intermedio</span>
       <div class="video">
-        <iframe src="https://www.youtube-nocookie.com/embed/ID_DEL_VIDEO"
+        <iframe src="https://www.youtube-nocookie.com/embed/JZ__UnxCI9o"
                 title="Cómo jugar a Mollete"
+                loading="lazy"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowfullscreen></iframe>
       </div>
+      <a class="enlace-ver" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=JZ__UnxCI9o">Ver en YouTube →</a>
+    </div>
+
+    <div class="caja video-modo ava">
+      <h3>Supermollete</h3><span class="insignia">Avanzado</span>
+      <!-- Cuando tengas el vídeo, sustituye el bloque "proximamente" por el iframe y el enlace, como en Mollete -->
+      <div class="video proximamente"><span>Vídeo próximamente</span></div>
+    </div>
+
+    <div class="caja video-modo fiesta">
+      <h3>Rifao</h3><span class="insignia">Fácil · modo fiesta</span>
+      <!-- Cuando tengas el vídeo, sustituye el bloque "proximamente" por el iframe y el enlace, como en Mollete -->
+      <div class="video proximamente"><span>Vídeo próximamente</span></div>
     </div>
 
     <h2>Síguenos</h2>
